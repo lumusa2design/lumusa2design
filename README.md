@@ -166,11 +166,11 @@ class lumusa2design:
 </a>
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=lumusa2design&theme=radical&hide_border=false" alt="Streak Stats"/>
+  <img src="https://streak-stats.demolab.com/?user=lumusa2design&theme=radical&hide_border=false" alt="Streak Stats"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lumusa2design&theme=tokyo-night&hide_border=false" alt="Activity Graph"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=lumusa2design&theme=tokyo-night&hide_border=false" alt="Activity Graph"/>
 </p>
 
 
